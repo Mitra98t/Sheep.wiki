@@ -1,6 +1,6 @@
 # Instruction Set
 
-All arguments are **[Numeric](Numbers.md)** type.
+All arguments are **[Numbers](Numbers.md)**.
 
 ## Index
 
