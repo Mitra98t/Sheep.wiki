@@ -11,6 +11,19 @@ All arguments are **Numeric** type.
 - [Arithmetical Instructions](#arithmetical-instructions)
   - [Addition](#addition)
   - [Subtraction](#subtraction)
+  - [Moltiplication](#moltiplication)
+  - [Division](#division)
+- [Memory Access Instructions](#memory-access-instructions)
+  - [Write in memory](#write-in-memory)
+  - [Read from memory](#read-from-memory)
+- [Stack Access Instructions](#stack-access-instructions)
+  - [Push on Stack](#push-on-stack)
+  - [POP from Stack](#pop-from-stack)
+- [Logical Instructions](#logical-instructions)
+  - [Compare](#compare)
+  - [Jump](#jump)
+- [Standard I/O](#standard-io)
+  - [Standard Output](#standard-output)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
