@@ -1,6 +1,6 @@
 # Instruction Set
 
-All arguments are **Numeric** type.
+All arguments are **[Numeric](Numbers.md)** type.
 
 ## Index
 
@@ -66,6 +66,8 @@ All arguments are **Numeric** type.
 `bBBB <i1> := memory[i1] = stack.pop()`
 
 ## Logical Instructions
+
+*See also [Flags](Flags.md)*
 
 ### Compare
 
